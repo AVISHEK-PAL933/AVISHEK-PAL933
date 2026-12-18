@@ -91,13 +91,7 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syashu16&theme=radical&layout=compact&hide_border=true" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AVISHEK-PAL933&theme=radical&hide_border=true"
-    alt="GitHub Activity Graph"
-    width="100%"
-  />
-</p>
+
 
 ---
 
