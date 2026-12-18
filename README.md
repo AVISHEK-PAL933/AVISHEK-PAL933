@@ -130,11 +130,11 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">Intelligent HR Recruiter Assistant</h3>
+      <h3 align="center">AI Farm - Multimodal Crop Disease Diagnosis</h3>
       <p align="center">
-        An AI-powered recruitment platform that parses resumes, matches candidates with job descriptions, generates match scores, ranks candidates, and assesses retention risks using LLMs.
+       An AI-powered agriculture platform combining crop disease diagnosis, weather risk prediction, and agricultural knowledge retrieval with crop suitability assessment and smart farming recommendations.
         <br/><br/>
-        <a href="https://github.com/AVISHEK-PAL933/intelligent-hr-assistant" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+        <a href="https://github.com/AVISHEK-PAL933/ai-farm-multimodal-disease-diagnosis" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
       </p>
       <p align="center">
         <code>Python</code> <code>LangChain</code> <code>Azure OpenAI</code> <code>NLP</code> <code>LLM</code>
@@ -142,9 +142,9 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
     </td>
 
 <td width="50%">
-  <h3 align="center">MediAssist AI - Agentic Healthcare Follow-up</h3>
+  <h3 align="center">Multi-Agent Healthcare Data Analytics System</h3>
   <p align="center">
-     An agentic healthcare application that processes prescriptions and discharge summaries, extracts medical information, and automates medication schedules, follow-up appointments, and recovery checklists.
+     A supervisor-based multi-agent healthcare system coordinating Medical Diagnosis, Medication, and Lab Agents to process healthcare queries, generate SQL queries, and retrieve database insights.
     <br/><br/>
     <a href="javascript:void(0)" onclick="alert('Code Coming Soon!')">View Code</a> | <a href="#" target="_blank">Live Demo</a>
   </p>
