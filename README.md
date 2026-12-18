@@ -114,46 +114,44 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
     </td>
 
     <td width="50%">
-      <h3 align="center">MediAssist AI - Agentic Healthcare Follow-up</h3>
-      <p align="center">
-        An agentic healthcare application that processes prescriptions and discharge summaries, extracts medical information, and automates medication schedules, follow-up appointments, and recovery checklists.
-        <br/><br/>
-        <a href="#" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
-      </p>
-      <p align="center">
-        <code>Python</code> <code>LangGraph</code> <code>Agentic AI</code> <code>RAG</code> <code>FAISS</code> <code>Streamlit</code>
-      </p>
-    </td>
-  </tr>
+<h3 align="center">MediAssist AI - Agentic Healthcare Follow-up</h3>
+<p align="center">
+  An agentic healthcare application that processes prescriptions and discharge summaries, extracts medical information, and automates medication schedules, follow-up appointments, and recovery checklists.
+  <br/><br/>
+  <a href="javascript:void(0)" onclick="alert('Code Coming Soon!')">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+</p>
+<p align="center">
+  <code>Python</code> <code>LangGraph</code> <code>Agentic AI</code> <code>RAG</code> <code>FAISS</code> <code>Streamlit</code>
+</p>
+</td>
+</tr>
 
-  <tr>
-    <td width="50%">
-      <h3 align="center">AI Farm - Multimodal Crop Disease Diagnosis</h3>
-      <p align="center">
-        An AI-powered agriculture platform combining crop disease diagnosis, weather risk prediction, and agricultural knowledge retrieval with crop suitability assessment and smart farming recommendations.
-        <br/><br/>
-        <a href="https://github.com/AVISHEK-PAL933/ai-farm-multimodal-disease-diagnosis" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
-      </p>
-      <p align="center">
-        <code>Python</code> <code>PyTorch</code> <code>ResNet50</code> <code>XGBoost</code> <code>FAISS-RAG</code>
-      </p>
-    </td>
+<tr>
+<td width="50%">
+  <h3 align="center">AI Farm - Multimodal Crop Disease Diagnosis</h3>
+  <p align="center">
+    An AI-powered agriculture platform combining crop disease diagnosis, weather risk prediction, and agricultural knowledge retrieval with crop suitability assessment and smart farming recommendations.
+    <br/><br/>
+    <a href="https://github.com/AVISHEK-PAL933/ai-farm-multimodal-disease-diagnosis" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+  </p>
+  <p align="center">
+    <code>Python</code> <code>PyTorch</code> <code>ResNet50</code> <code>XGBoost</code> <code>FAISS-RAG</code>
+  </p>
+</td>
 
-    <td width="50%">
-      <h3 align="center">Multi-Agent Healthcare Data Analytics System</h3>
-      <p align="center">
-        A supervisor-based multi-agent healthcare system that coordinates specialized Medical Diagnosis, Medication, and Lab Agents to process healthcare queries, generate SQL queries, and retrieve database insights.
-        <br/><br/>
-        <a href="#" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
-      </p>
-      <p align="center">
-        <code>Python</code> <code>Agentic AI</code> <code>Multi-Agent Systems</code> <code>SQL</code> <code>LangGraph</code> <code>LLM</code>
-      </p>
-    </td>
-  </tr>
+<td width="50%">
+  <h3 align="center">Multi-Agent Healthcare Data Analytics System</h3>
+  <p align="center">
+    A supervisor-based multi-agent healthcare system that coordinates specialized Medical Diagnosis, Medication, and Lab Agents to process healthcare queries, generate SQL queries, and retrieve database insights.
+    <br/><br/>
+    <a href="javascript:void(0)" onclick="alert('Code Coming Soon!')">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+  </p>
+  <p align="center">
+    <code>Python</code> <code>Agentic AI</code> <code>Multi-Agent Systems</code> <code>SQL</code> <code>LangGraph</code> <code>LLM</code>
+  </p>
+</td>
+</tr>
 </table>
-
-
 ---
 ---
 
