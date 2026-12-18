@@ -92,7 +92,11 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AVISHEK-PAL933&theme=radical&hide_border=true" alt="GitHub Activity Graph"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=AVISHEK-PAL933&theme=radical&hide_border=true"
+    alt="GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 ---
