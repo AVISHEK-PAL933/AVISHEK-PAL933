@@ -102,54 +102,57 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">AgriMind AI - Smart Crop Prediction & Advisory System</h3>
+      <h3 align="center">Intelligent HR Recruiter Assistant</h3>
       <p align="center">
-        An AI-powered agriculture analytics platform that predicts crop yield, recommends suitable crops, and provides smart farming insights using weather, soil, and environmental factors.
+        An AI-powered recruitment platform that parses resumes, matches candidates with job descriptions, generates match scores, ranks candidates, and assesses retention risks using LLMs.
         <br/><br/>
-        <a href="https://github.com/AVISHEK-PAL933/Automated-Resume-Screening-System-and-Job-recommdation-System" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+        <a href="https://github.com/AVISHEK-PAL933/intelligent-hr-assistant" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
       </p>
       <p align="center">
-        <code>Python</code> <code>Machine Learning</code> <code>Agentic AI</code> <code>Streamlit</code> <code>Kaggle Dataset</code>
-      </p>
+        <code>Python</code> <code>LangChain</code> <code>Azure OpenAI</code> <code>NLP</code> <code>LLM</code>
       </p>
     </td>
+
     <td width="50%">
-      <h3 align="center">FraudShield AI - Intelligent Financial Fraud Detection</h3>
+      <h3 align="center">MediAssist AI - Agentic Healthcare Follow-up</h3>
       <p align="center">
-       A real-time fraud detection system using machine learning and AI agents to identify suspicious financial transactions with explainable analytics and automated risk scoring.
+        An agentic healthcare application that processes prescriptions and discharge summaries, extracts medical information, and automates medication schedules, follow-up appointments, and recovery checklists.
         <br/><br/>
-        <a href="https://github.com/AVISHEK-PAL933/AI-Based-Intelligent-Financial-Fraud-Detection" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+        <a href="#" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
       </p>
       <p align="center">
-        <code>Python</code> <code>XGBoost</code> <code>Agentic AI</code> <code>Streamlit</code>
+        <code>Python</code> <code>LangGraph</code> <code>Agentic AI</code> <code>RAG</code> <code>FAISS</code> <code>Streamlit</code>
       </p>
     </td>
   </tr>
+
   <tr>
     <td width="50%">
-      <h3 align="center">CosmoMind AI - Space Mission & Exoplanet Analytics</h3>
+      <h3 align="center">AI Farm - Multimodal Crop Disease Diagnosis</h3>
       <p align="center">
-        An AI-driven space analytics platform that analyzes NASA and Kaggle datasets to predict mission success, classify exoplanets, and generate autonomous insights using Agentic AI workflows.
+        An AI-powered agriculture platform combining crop disease diagnosis, weather risk prediction, and agricultural knowledge retrieval with crop suitability assessment and smart farming recommendations.
         <br/><br/>
-        <a href="https://github.com/AVISHEK-PAL933/Cosmomind-AI-Space Mission-Exoplanet." target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+        <a href="https://github.com/AVISHEK-PAL933/ai-farm-multimodal-disease-diagnosis" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
       </p>
       <p align="center">
-        <code>Discord</code> <code>GenAI</code> <code>Asyncio</code> <code>Python</code>
+        <code>Python</code> <code>PyTorch</code> <code>ResNet50</code> <code>XGBoost</code> <code>FAISS-RAG</code>
       </p>
     </td>
+
     <td width="50%">
-      <h3 align="center">ClimateSense AI - Intelligent Weather Forecasting System</h3>
+      <h3 align="center">Multi-Agent Healthcare Data Analytics System</h3>
       <p align="center">
-        An AI-powered weather analytics platform that predicts temperature, rainfall, and climate patterns using real-time weather and Kaggle datasets with autonomous Agentic AI insights.
+        A supervisor-based multi-agent healthcare system that coordinates specialized Medical Diagnosis, Medication, and Lab Agents to process healthcare queries, generate SQL queries, and retrieve database insights.
         <br/><br/>
-        <a href="https://github.com/AVISHEK-PAL933/Climate-Sense-AI-Intelligent-Forecasting." target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+        <a href="#" target="_blank">View Code</a> | <a href="#" target="_blank">Live Demo</a>
       </p>
       <p align="center">
-        <code>Python</code> <code>Tensorflow</code> <code>Streamlit</code> <code>Plotly</code>
+        <code>Python</code> <code>Agentic AI</code> <code>Multi-Agent Systems</code> <code>SQL</code> <code>LangGraph</code> <code>LLM</code>
       </p>
     </td>
   </tr>
 </table>
+
 
 ---
 ---
