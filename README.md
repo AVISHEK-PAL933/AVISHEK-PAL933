@@ -171,11 +171,10 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
   <tr>
     <td valign="top" width="50%">
       <h4>🏅 Key Achievements</h4>
-      <ul>
-        <li><b>will be updated later</b> (Python)</li>
-        <li><b>will be updated later</b> (2025)</li>
-         <li><b>will be updated later</b> (2025)</li>
-      </ul>
+<ul>
+    <li><b>Research:</b> Conducted research on Context-Aware Multimodal Fusion for Crop Disease Diagnosis in Low-Resource Agricultural Environments.</li>
+    <li><b>Hackathon:</b> Developed an Intelligent Workflow Automation Agent as part of the Snowflake CoCo CLI Hackathon 2026.</li>
+</ul>
     </td>
     <td valign="top" width="50%">
       <h4>📜 Core Certifications</h4>
