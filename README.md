@@ -152,6 +152,19 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
 </td>
 </tr>
 </table>
+<h3 align="center">MediAssist AI - Agentic Healthcare Follow-up</h3>
+<p align="center">
+  An agentic healthcare application that processes prescriptions and discharge summaries, extracts medical information, and automates medication schedules, follow-up appointments, and recovery checklists.
+  <br/><br/>
+  <a href="javascript:void(0)" onclick="alert('Code Coming Soon!')">View Code</a> | <a href="#" target="_blank">Live Demo</a>
+</p>
+<p align="center">
+  <code>Python</code> <code>LangGraph</code> <code>Agentic AI</code> <code>RAG</code> <code>FAISS</code> <code>Streamlit</code>
+</p>
+</td>
+</tr>
+
+<tr>
 ---
 ---
 
