@@ -152,11 +152,6 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
 </table>
 
 ---
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sayandip30882636&theme=dracula&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
-
 ---
 
 ### ✍️ Random Dev Quote
@@ -166,10 +161,7 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
 
 ---
 
-### 🔝 Top Contributed Repo
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=sayandip30882636&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
-</p>
+
 
 ---
 
@@ -189,12 +181,9 @@ I enjoy working with Python, SQL, Power BI, and Machine Learning models, and I a
       <h4>📜 Core Certifications</h4>
       <details>
         <summary>Click to see my certifications</summary>
-        <ul>
-            <li>will be updated later</li>
-            <li>will be updated later</li>
-            <li>will be updated later</li>
-            <li>will be updated later</li>
-        </ul>
+       <ul>
+    <li>AI-103 Certification</li>
+ </ul>
       </details>
     </td>
   </tr>
